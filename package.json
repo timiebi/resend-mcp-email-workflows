@@ -1,0 +1,27 @@
+{
+  "name": "resendwork-delivery-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Password-reset emails and verified webhooks with Resend, operated from Claude Code via Resend MCP.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "dev": "tsx --env-file=.env src/server.ts",
+    "send:scenarios": "tsx --env-file=.env scripts/run-scenarios.ts",
+    "report": "tsx --env-file=.env scripts/report.ts",
+    "test": "tsx --test test/*.test.ts",
+    "test:hook": "node --test test/hook.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "resend": "^6.39.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "standardwebhooks": "^1.1.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
